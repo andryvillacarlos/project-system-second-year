@@ -1,0 +1,91 @@
+*{
+    font-family : "poppins";
+}
+  .order-card {
+    border-radius: 10px;
+    overflow: hidden;
+    transition: transform 0.3s ease-in-out;
+}
+
+.order-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.order-card .card-body {
+    padding: 1.5rem;
+    background-color: #f8f9fa;
+}
+
+.order-card .card-footer {
+    background-color: #fff;
+    padding: 1rem;
+    border-top: 1px solid #ddd;
+}
+
+.product-image {
+    width: 60px;
+    height: auto;
+    margin-right: 15px;
+    border-radius: 8px;
+}
+
+.order-date {
+    color: #6c757d;
+    font-size: 0.875rem;
+}
+
+.badge {
+    font-size: 0.875rem;
+    font-weight: 600;
+}
+
+.cancel-btn {
+    width: 100%;
+    background-color: #dc3545;
+    border: none;
+    font-size: 1rem;
+    padding: 10px;
+    border-radius: 5px;
+    color: white;
+    font-weight: 600;
+    transition: background-color 0.3s;
+}
+
+.cancel-btn:hover {
+    background-color: #c82333;
+}
+
+.order-summary {
+    font-size: 0.9rem;
+    color: #495057;
+}
+
+.order-summary strong {
+    font-weight: 700;
+}
+
+.order-status {
+    font-weight: 600;
+}
+
+.conHead {
+position: relative;
+display: flex;
+align-items: center;
+justify-content: center;
+padding: 1rem;
+border-bottom: 1px solid #dee2e6;
+}
+
+.btn-back {
+position: absolute;
+left: 1rem;
+top: 50%;
+transform: translateY(-50%);
+}
+
+
+.hehehe{
+width: 60%;
+}

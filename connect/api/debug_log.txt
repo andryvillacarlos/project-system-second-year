@@ -1,0 +1,9 @@
+Array
+(
+    [productId] => 165
+    [productName] => HP Pavilion Plus 14-EW1009TU (Moonlight Blue)
+    [userName] => Luna Redoble
+    [selectedQuantity] => 1
+    [productPrice] => 64990
+    [productImage] => ../../connect/uploads/1744293523_HP_Pavilion_Plus_14-EW1009TU_(Moonlight_Blue).jpg
+)
